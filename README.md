@@ -10,4 +10,4 @@ cd By-Hand
 open "By Hand.xcodeproj"
 ```
 
-In Xcode, select the **By Hand** scheme, choose an iPad or iPhone simulator running iOS 17 or later, and press **⌘R**.
+In Xcode, select the **By Hand** scheme, choose an iPad simulator running iOS 17 or later, and press **⌘R**.
