@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000000000000000000000C8 /* AlphaMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* AlphaMap.swift */; };
+		0000000000000000000000C9 /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* Artwork.swift */; };
+		0000000000000000000000CA /* BookExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* BookExport.swift */; };
+		0000000000000000000000CB /* BookSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* BookSurface.swift */; };
+		0000000000000000000000CC /* ByHandDesk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* ByHandDesk.swift */; };
+		0000000000000000000000CD /* DeskLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* DeskLayout.swift */; };
+		0000000000000000000000CE /* DeskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* DeskStore.swift */; };
+		0000000000000000000000CF /* Drawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006B /* Drawing.swift */; };
+		0000000000000000000000D0 /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006C /* Editor.swift */; };
+		0000000000000000000000D1 /* ExportPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006D /* ExportPanel.swift */; };
+		0000000000000000000000D2 /* FirstBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006E /* FirstBook.swift */; };
+		0000000000000000000000D3 /* GlassControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006F /* GlassControls.swift */; };
+		0000000000000000000000D4 /* IllustratedGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000070 /* IllustratedGuide.swift */; };
+		0000000000000000000000D5 /* Inspectors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000071 /* Inspectors.swift */; };
+		0000000000000000000000D6 /* Lettering.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000072 /* Lettering.swift */; };
+		0000000000000000000000D7 /* Materials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000073 /* Materials.swift */; };
+		0000000000000000000000D8 /* PageReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000074 /* PageReader.swift */; };
+		0000000000000000000000D9 /* Panels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000075 /* Panels.swift */; };
+		0000000000000000000000DA /* PrintRecipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000076 /* PrintRecipe.swift */; };
+		0000000000000000000000DB /* Printer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000077 /* Printer.swift */; };
+		0000000000000000000000DC /* Scrapbook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000078 /* Scrapbook.swift */; };
+		0000000000000000000000DD /* Seam.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000079 /* Seam.swift */; };
+		0000000000000000000000DE /* StickerKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007A /* StickerKeyboard.swift */; };
+		0000000000000000000000DF /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007B /* Studio.swift */; };
+		0000000000000000000000E0 /* StudioArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007C /* StudioArt.swift */; };
+		0000000000000000000000E1 /* SupplyTray.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007D /* SupplyTray.swift */; };
+		0000000000000000000000E2 /* ToolDock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007E /* ToolDock.swift */; };
+		0000000000000000000000E3 /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007F /* Tools.swift */; };
+		0000000000000000000000E4 /* Welcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000080 /* Welcome.swift */; };
+		0000000000000000000000E5 /* By_HandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000081 /* By_HandApp.swift */; };
+		0000000000000000000000E6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000082 /* ContentView.swift */; };
+		0000000000000000000000E7 /* AppAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000083 /* AppAssets.xcassets */; };
+		0000000000000000000000E8 /* Resources.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000084 /* Resources.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000010 /* START-HERE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "START-HERE.md"; sourceTree = "<group>"; };
+		000000000000000000000014 /* By Hand.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "By Hand.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000064 /* AlphaMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaMap.swift; sourceTree = "<group>"; };
+		000000000000000000000065 /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* BookExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookExport.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* BookSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSurface.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* ByHandDesk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByHandDesk.swift; sourceTree = "<group>"; };
+		000000000000000000000069 /* DeskLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskLayout.swift; sourceTree = "<group>"; };
+		00000000000000000000006A /* DeskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskStore.swift; sourceTree = "<group>"; };
+		00000000000000000000006B /* Drawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Drawing.swift; sourceTree = "<group>"; };
+		00000000000000000000006C /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		00000000000000000000006D /* ExportPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportPanel.swift; sourceTree = "<group>"; };
+		00000000000000000000006E /* FirstBook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstBook.swift; sourceTree = "<group>"; };
+		00000000000000000000006F /* GlassControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassControls.swift; sourceTree = "<group>"; };
+		000000000000000000000070 /* IllustratedGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IllustratedGuide.swift; sourceTree = "<group>"; };
+		000000000000000000000071 /* Inspectors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inspectors.swift; sourceTree = "<group>"; };
+		000000000000000000000072 /* Lettering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lettering.swift; sourceTree = "<group>"; };
+		000000000000000000000073 /* Materials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Materials.swift; sourceTree = "<group>"; };
+		000000000000000000000074 /* PageReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageReader.swift; sourceTree = "<group>"; };
+		000000000000000000000075 /* Panels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panels.swift; sourceTree = "<group>"; };
+		000000000000000000000076 /* PrintRecipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrintRecipe.swift; sourceTree = "<group>"; };
+		000000000000000000000077 /* Printer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Printer.swift; sourceTree = "<group>"; };
+		000000000000000000000078 /* Scrapbook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scrapbook.swift; sourceTree = "<group>"; };
+		000000000000000000000079 /* Seam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Seam.swift; sourceTree = "<group>"; };
+		00000000000000000000007A /* StickerKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerKeyboard.swift; sourceTree = "<group>"; };
+		00000000000000000000007B /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		00000000000000000000007C /* StudioArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioArt.swift; sourceTree = "<group>"; };
+		00000000000000000000007D /* SupplyTray.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplyTray.swift; sourceTree = "<group>"; };
+		00000000000000000000007E /* ToolDock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolDock.swift; sourceTree = "<group>"; };
+		00000000000000000000007F /* Tools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tools.swift; sourceTree = "<group>"; };
+		000000000000000000000080 /* Welcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welcome.swift; sourceTree = "<group>"; };
+		000000000000000000000081 /* By_HandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = By_HandApp.swift; sourceTree = "<group>"; };
+		000000000000000000000082 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000083 /* AppAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = AppAssets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000084 /* Resources.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* START-HERE.md */,
+				000000000000000000000003 /* By Hand */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* By Hand */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000081 /* By_HandApp.swift */,
+				000000000000000000000082 /* ContentView.swift */,
+				000000000000000000000083 /* AppAssets.xcassets */,
+				000000000000000000000007 /* ByHandKit */,
+			);
+			path = "By Hand";
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000014 /* By Hand.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* ByHandKit */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000064 /* AlphaMap.swift */,
+				000000000000000000000065 /* Artwork.swift */,
+				000000000000000000000066 /* BookExport.swift */,
+				000000000000000000000067 /* BookSurface.swift */,
+				000000000000000000000068 /* ByHandDesk.swift */,
+				000000000000000000000069 /* DeskLayout.swift */,
+				00000000000000000000006A /* DeskStore.swift */,
+				00000000000000000000006B /* Drawing.swift */,
+				00000000000000000000006C /* Editor.swift */,
+				00000000000000000000006D /* ExportPanel.swift */,
+				00000000000000000000006E /* FirstBook.swift */,
+				00000000000000000000006F /* GlassControls.swift */,
+				000000000000000000000070 /* IllustratedGuide.swift */,
+				000000000000000000000071 /* Inspectors.swift */,
+				000000000000000000000072 /* Lettering.swift */,
+				000000000000000000000073 /* Materials.swift */,
+				000000000000000000000074 /* PageReader.swift */,
+				000000000000000000000075 /* Panels.swift */,
+				000000000000000000000076 /* PrintRecipe.swift */,
+				000000000000000000000077 /* Printer.swift */,
+				000000000000000000000078 /* Scrapbook.swift */,
+				000000000000000000000079 /* Seam.swift */,
+				00000000000000000000007A /* StickerKeyboard.swift */,
+				00000000000000000000007B /* Studio.swift */,
+				00000000000000000000007C /* StudioArt.swift */,
+				00000000000000000000007D /* SupplyTray.swift */,
+				00000000000000000000007E /* ToolDock.swift */,
+				00000000000000000000007F /* Tools.swift */,
+				000000000000000000000080 /* Welcome.swift */,
+				000000000000000000000084 /* Resources.xcassets */,
+			);
+			path = ByHandKit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000005 /* By Hand */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000029 /* Build configuration list for PBXNativeTarget "By Hand" */;
+			buildPhases = (
+				00000000000000000000000A /* Sources */,
+				00000000000000000000000B /* Frameworks */,
+				00000000000000000000000C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "By Hand";
+			productName = "By Hand";
+			productReference = 000000000000000000000014 /* By Hand.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					000000000000000000000005 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000028 /* Build configuration list for PBXProject "By Hand" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000005 /* By Hand */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000E7 /* AppAssets.xcassets in Resources */,
+				0000000000000000000000E8 /* Resources.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000C8 /* AlphaMap.swift in Sources */,
+				0000000000000000000000C9 /* Artwork.swift in Sources */,
+				0000000000000000000000CA /* BookExport.swift in Sources */,
+				0000000000000000000000CB /* BookSurface.swift in Sources */,
+				0000000000000000000000CC /* ByHandDesk.swift in Sources */,
+				0000000000000000000000CD /* DeskLayout.swift in Sources */,
+				0000000000000000000000CE /* DeskStore.swift in Sources */,
+				0000000000000000000000CF /* Drawing.swift in Sources */,
+				0000000000000000000000D0 /* Editor.swift in Sources */,
+				0000000000000000000000D1 /* ExportPanel.swift in Sources */,
+				0000000000000000000000D2 /* FirstBook.swift in Sources */,
+				0000000000000000000000D3 /* GlassControls.swift in Sources */,
+				0000000000000000000000D4 /* IllustratedGuide.swift in Sources */,
+				0000000000000000000000D5 /* Inspectors.swift in Sources */,
+				0000000000000000000000D6 /* Lettering.swift in Sources */,
+				0000000000000000000000D7 /* Materials.swift in Sources */,
+				0000000000000000000000D8 /* PageReader.swift in Sources */,
+				0000000000000000000000D9 /* Panels.swift in Sources */,
+				0000000000000000000000DA /* PrintRecipe.swift in Sources */,
+				0000000000000000000000DB /* Printer.swift in Sources */,
+				0000000000000000000000DC /* Scrapbook.swift in Sources */,
+				0000000000000000000000DD /* Seam.swift in Sources */,
+				0000000000000000000000DE /* StickerKeyboard.swift in Sources */,
+				0000000000000000000000DF /* Studio.swift in Sources */,
+				0000000000000000000000E0 /* StudioArt.swift in Sources */,
+				0000000000000000000000E1 /* SupplyTray.swift in Sources */,
+				0000000000000000000000E2 /* ToolDock.swift in Sources */,
+				0000000000000000000000E3 /* Tools.swift in Sources */,
+				0000000000000000000000E4 /* Welcome.swift in Sources */,
+				0000000000000000000000E5 /* By_HandApp.swift in Sources */,
+				0000000000000000000000E6 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00000000000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = Q84F5AWCPK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "By Hand";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photograph to use as a print or sticker in your scrapbook.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.byhand.scrapbook.v1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = Q84F5AWCPK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "By Hand";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photograph to use as a print or sticker in your scrapbook.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.byhand.scrapbook.v1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000028 /* Build configuration list for PBXProject "By Hand" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001E /* Debug */,
+				00000000000000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000029 /* Build configuration list for PBXNativeTarget "By Hand" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000020 /* Debug */,
+				000000000000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
